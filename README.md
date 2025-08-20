@@ -2,14 +2,6 @@
 
 Welcome to **Awesome Useful Websites** – a collection of cool and super useful websites that make your life easier, smarter, and sometimes just more fun!  
 
-This list is inspired by gems shared on [Product Hunt](https://www.producthunt.com/), [Reddit’s r/InternetIsBeautiful](https://www.reddit.com/r/InternetIsBeautiful/), [Hacker News](https://news.ycombinator.com/), and [X (Twitter)](https://x.com/).  
-
-To make things simple, each site comes with tags:  
-
-- **$** = Paid services  
-- **@** = Student perks (discounts or free plans)  
-- **!** = Currently offline, but worth knowing  
-
 ---
 
 ## 🌟 Categories You’ll Love  
